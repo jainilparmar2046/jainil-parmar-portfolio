@@ -2,1317 +2,489 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101827">
-
-<meta name="description" content="Jainil Parmar - Relationship Officer specializing in Corporate Relations, Business Development, Recruitment and Placement Operations.">
-
-<meta property="og:title" content="Jainil Parmar | Professional Portfolio">
-<meta property="og:description" content="Connecting people, businesses and opportunities.">
-<meta property="og:type" content="website">
-
-<title>Jainil Parmar | Professional Portfolio</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --bg: #0b1220;
-  --surface: #111c2e;
-  --surface2: #17243a;
-  --text: #f4f7fb;
-  --muted: #a3b0c2;
-  --accent: #61d6bd;
-  --accent2: #8cebd5;
-  --border: rgba(255,255,255,.10);
-  --container: 1120px;
-}
-
-* { margin:0; padding:0; box-sizing:border-box; }
-
-html { scroll-behavior:smooth; scroll-padding-top:90px; }
-
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:'DM Sans',sans-serif;
-  line-height:1.7;
-  overflow-x:hidden;
-}
-
-a { color:inherit; text-decoration:none; }
-
-button { font:inherit; }
-
-.container {
-  width:min(var(--container), calc(100% - 48px));
-  margin:auto;
-}
-
-.page-glow {
-  position:absolute;
-  width:450px;
-  height:450px;
-  border-radius:50%;
-  filter:blur(130px);
-  opacity:.12;
-  pointer-events:none;
-  z-index:-1;
-  background:var(--accent);
-}
-
-.glow-one { top:100px; left:-200px; }
-.glow-two { top:750px; right:-250px; }
-
-.site-header {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(11,18,32,.90);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--border);
-}
-
-.nav {
-  height:78px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
-
-.brand {
-  font-family:'Manrope',sans-serif;
-  font-size:29px;
-  font-weight:800;
-  letter-spacing:-2px;
-}
-
-.brand span { color:var(--accent); }
-
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:30px;
-}
-
-.nav-links a {
-  font-size:13px;
-  color:var(--muted);
-  transition:.25s;
-}
-
-.nav-links a:hover { color:var(--accent); }
-
-.nav-links .nav-contact {
-  padding:10px 18px;
-  border:1px solid var(--accent);
-  border-radius:30px;
-  color:var(--accent);
-}
-
-.menu-toggle {
-  display:none;
-  border:0;
-  background:none;
-  color:white;
-  font-size:25px;
-  cursor:pointer;
-}
-
-.hero {
-  min-height:680px;
-  padding-top:100px;
-  padding-bottom:100px;
-  display:grid;
-  grid-template-columns:1.3fr .7fr;
-  gap:75px;
-  align-items:center;
-  position:relative;
-}
-
-.eyebrow {
-  color:var(--accent);
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:2px;
-  margin-bottom:18px;
-}
-
-.status-dot {
-  display:inline-block;
-  height:8px;
-  width:8px;
-  border-radius:50%;
-  background:var(--accent);
-  margin-right:8px;
-  box-shadow:0 0 12px var(--accent);
-}
-
-.hero-intro { color:var(--muted); font-size:19px; }
-
-.hero h1 {
-  font-family:'Manrope',sans-serif;
-  font-size:clamp(52px,7vw,82px);
-  letter-spacing:-4px;
-  line-height:1.12;
-  margin:10px 0 15px;
-}
-
-.hero h1 span { color:var(--accent); }
-
-.hero h2 {
-  font-size:20px;
-  font-weight:600;
-  margin-bottom:24px;
-}
-
-.divider-mark { color:var(--accent); }
-
-.hero-description {
-  max-width:570px;
-  font-size:17px;
-  color:var(--muted);
-  line-height:1.9;
-}
-
-.hero-actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:15px;
-  margin-top:32px;
-}
-
-.button {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:12px;
-  padding:13px 23px;
-  border-radius:8px;
-  font-size:14px;
-  font-weight:700;
-  border:1px solid transparent;
-  cursor:pointer;
-  transition:.25s;
-}
-
-.button:hover { transform:translateY(-3px); }
-
-.button-primary {
-  background:var(--accent);
-  color:#0b1720;
-}
-
-.button-primary:hover { background:var(--accent2); }
-
-.button-secondary,.button-outline {
-  border-color:var(--border);
-  background:transparent;
-  color:var(--text);
-}
-
-.button-secondary:hover,.button-outline:hover {
-  border-color:var(--accent);
-  color:var(--accent);
-}
-
-.hero-meta {
-  display:flex;
-  flex-wrap:wrap;
-  gap:22px;
-  margin-top:35px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.hero-meta a:hover { color:var(--accent); }
-
-.hero-card {
-  background:linear-gradient(145deg,#17253a,#101a2b);
-  border:1px solid var(--border);
-  border-radius:20px;
-  padding:30px;
-  box-shadow:0 25px 80px rgba(0,0,0,.25);
-}
-
-.card-topline {
-  display:flex;
-  justify-content:space-between;
-  font-size:10px;
-  letter-spacing:1.5px;
-  color:var(--muted);
-  margin-bottom:25px;
-}
-
-.avatar {
-  width:125px;
-  height:125px;
-  border-radius:50%;
-  overflow:hidden;
-  border:3px solid var(--accent);
-  margin-bottom:22px;
-  background:var(--surface2);
-}
-
-.avatar img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-
-.hero-card h3 {
-  font-family:'Manrope',sans-serif;
-  font-size:25px;
-}
-
-.card-role {
-  color:var(--accent);
-  font-size:14px;
-  margin-top:3px;
-}
-
-.card-rule {
-  height:1px;
-  background:var(--border);
-  margin:23px 0;
-}
-
-.profile-fact {
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  font-size:12px;
-  margin:15px 0;
-}
-
-.profile-fact span { color:var(--muted); }
-.profile-fact strong { text-align:right; }
-
-.profile-tag {
-  background:rgba(97,214,189,.09);
-  border:1px solid rgba(97,214,189,.2);
-  color:var(--accent);
-  padding:12px;
-  border-radius:8px;
-  font-size:11px;
-  text-align:center;
-  margin-top:22px;
-}
-
-.section {
-  padding:100px 0;
-}
-
-.section-soft {
-  background:rgba(255,255,255,.025);
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
-}
-
-.section-heading { margin-bottom:50px; }
-
-.section-heading h2 {
-  font-family:'Manrope',sans-serif;
-  font-size:clamp(30px,4vw,43px);
-  letter-spacing:-1.5px;
-  line-height:1.3;
-}
-
-.section-heading h2 span { color:var(--accent); }
-
-.section-subtitle {
-  color:var(--muted);
-  font-size:13px;
-  margin-top:12px;
-}
-
-.about-grid {
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:65px;
-}
-
-.about-lead {
-  font-size:21px;
-  line-height:1.9;
-  color:#e0e8f2;
-}
-
-.about-detail {
-  border-left:2px solid var(--accent);
-  padding-left:25px;
-  color:var(--muted);
-  font-size:15px;
-}
-
-.text-link {
-  display:inline-block;
-  margin-top:25px;
-  color:var(--accent);
-  font-weight:700;
-  font-size:13px;
-}
-
-.experience-card {
-  display:grid;
-  grid-template-columns:230px 1fr;
-  gap:40px;
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:38px;
-}
-
-.date-pill {
-  display:inline-block;
-  color:var(--accent);
-  background:rgba(97,214,189,.09);
-  padding:8px 13px;
-  border-radius:30px;
-  font-size:11px;
-  font-weight:700;
-}
-
-.promotion-note {
-  display:block;
-  margin-top:15px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.company-name {
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:1px;
-  color:var(--accent);
-}
-
-.company-name span { color:var(--muted); }
-
-.experience-content h3 {
-  font-family:'Manrope',sans-serif;
-  font-size:23px;
-  margin:12px 0;
-}
-
-.arrow { color:var(--accent); }
-
-.experience-summary {
-  color:var(--muted);
-  margin-bottom:30px;
-  font-size:14px;
-}
-
-.role-block { margin-top:25px; }
-
-.role-block h4 {
-  font-size:15px;
-  margin-bottom:13px;
-}
-
-.role-block ul {
-  padding-left:19px;
-  color:var(--muted);
-  font-size:13px;
-}
-
-.role-block li { padding:5px 0; }
-
-.stats-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:17px;
-}
-
-.stat-card {
-  background:var(--surface);
-  border:1px solid var(--border);
-  padding:27px 22px;
-  border-radius:12px;
-  display:flex;
-  flex-direction:column;
-  min-height:165px;
-}
-
-.stat-number {
-  font-family:'Manrope',sans-serif;
-  font-size:42px;
-  font-weight:800;
-  color:var(--accent);
-}
-
-.stat-label {
-  font-size:12px;
-  color:var(--muted);
-  line-height:1.6;
-}
-
-.stat-line {
-  width:35px;
-  height:2px;
-  background:var(--accent);
-  margin-top:auto;
-}
-
-.target-highlight {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:25px;
-  background:rgba(97,214,189,.07);
-  border:1px solid rgba(97,214,189,.18);
-  border-radius:12px;
-  padding:28px 35px;
-  margin-top:22px;
-}
-
-.target-label {
-  color:var(--accent);
-  font-size:10px;
-  letter-spacing:1.5px;
-  font-weight:700;
-}
-
-.target-highlight h3 {
-  font-family:'Manrope',sans-serif;
-  font-size:43px;
-}
-
-.target-highlight h3 span {
-  color:var(--muted);
-  font-size:25px;
-}
-
-.target-highlight p {
-  color:var(--muted);
-  font-size:13px;
-  max-width:350px;
-}
-
-.skills-layout {
-  display:grid;
-  grid-template-columns:1.4fr .6fr;
-  gap:22px;
-}
-
-.skill-panel {
-  background:var(--surface);
-  border:1px solid var(--border);
-  padding:30px;
-  border-radius:13px;
-}
-
-.skill-panel h3 {
-  font-family:'Manrope',sans-serif;
-  font-size:19px;
-  margin-bottom:22px;
-}
-
-.skill-tags {
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-}
-
-.skill-tags span {
-  border:1px solid var(--border);
-  padding:9px 13px;
-  border-radius:7px;
-  color:#c2cfde;
-  font-size:11px;
-  transition:.2s;
-}
-
-.skill-tags span:hover {
-  color:var(--accent);
-  border-color:var(--accent);
-}
-
-.tool-item {
-  display:flex;
-  gap:13px;
-  align-items:center;
-  margin:23px 0;
-}
-
-.tool-icon {
-  width:39px;
-  height:39px;
-  border-radius:8px;
-  background:#244d8a;
-  display:grid;
-  place-items:center;
-  font-weight:800;
-}
-
-.tool-icon.google { background:#245c53; }
-
-.tool-item strong { display:block; font-size:13px; }
-.tool-item small { display:block; color:var(--muted); font-size:11px; }
-
-.education-list {
-  border-left:1px solid var(--border);
-  margin-left:10px;
-}
-
-.education-item {
-  display:grid;
-  grid-template-columns:170px 1fr;
-  gap:25px;
-  padding:0 0 35px 30px;
-  position:relative;
-}
-
-.education-item:before {
-  content:"";
-  position:absolute;
-  width:9px;
-  height:9px;
-  border-radius:50%;
-  background:var(--accent);
-  left:-5px;
-  top:7px;
-}
-
-.education-year {
-  color:var(--accent);
-  font-size:12px;
-  font-weight:700;
-}
-
-.education-item h3 {
-  font-size:17px;
-  margin-bottom:5px;
-}
-
-.education-item p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-.education-item span {
-  color:#75869b;
-  font-size:11px;
-}
-
-.language-row {
-  display:flex;
-  align-items:center;
-  gap:25px;
-  border-top:1px solid var(--border);
-  padding-top:25px;
-  flex-wrap:wrap;
-}
-
-.language-row strong {
-  color:var(--accent);
-  font-size:11px;
-  letter-spacing:1px;
-}
-
-.language-row span {
-  font-size:13px;
-  color:var(--muted);
-}
-
-.contact-section {
-  padding:100px 0;
-  background:linear-gradient(140deg,#13283a,#0b1220);
-  border-top:1px solid var(--border);
-  text-align:center;
-}
-
-.contact-inner h2 {
-  font-family:'Manrope',sans-serif;
-  font-size:clamp(35px,5vw,53px);
-  line-height:1.3;
-  letter-spacing:-2px;
-}
-
-.contact-inner h2 span { color:var(--accent); }
-
-.contact-copy {
-  max-width:550px;
-  margin:20px auto 30px;
-  color:var(--muted);
-  font-size:15px;
-}
-
-.contact-actions {
-  display:flex;
-  justify-content:center;
-  gap:15px;
-  flex-wrap:wrap;
-}
-
-.contact-details {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:30px;
-  margin-top:40px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.contact-details a:hover { color:var(--accent); }
-
-.footer {
-  border-top:1px solid var(--border);
-  padding:25px 0;
-}
-
-.footer-inner {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-}
-
-.footer p,.footer-inner>a:last-child {
-  color:var(--muted);
-  font-size:11px;
-}
-
-.footer-inner>a:last-child:hover { color:var(--accent); }
-
-.reveal {
-  opacity:0;
-  transform:translateY(22px);
-  transition:opacity .7s ease,transform .7s ease;
-}
-
-.reveal.visible {
-  opacity:1;
-  transform:translateY(0);
-}
-
-@media(max-width:850px) {
-  .nav-links { gap:15px; }
-  .nav-links a { font-size:12px; }
-  .hero { gap:35px; }
-  .experience-card { grid-template-columns:180px 1fr; }
-  .stats-grid { grid-template-columns:repeat(2,1fr); }
-  .skills-layout { grid-template-columns:1fr; }
-}
-
-@media(max-width:650px) {
-  .container { width:calc(100% - 36px); }
-
-  .nav { height:68px; }
-
-  .menu-toggle {
-    display:block;
-    width:42px;
-    height:42px;
-  }
-
-  .menu-toggle span {
-    display:block;
-    width:23px;
-    height:2px;
-    background:var(--text);
-    margin:5px auto;
-    transition:.2s;
-  }
-
-  .nav-links {
-    display:none;
-    position:absolute;
-    top:68px;
-    left:0;
-    width:100%;
-    background:#101a2b;
-    border-bottom:1px solid var(--border);
-    padding:22px;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-  }
-
-  .nav-links.open { display:flex; }
-
-  .nav-links a {
-    padding:13px;
-    font-size:14px;
-  }
-
-  .nav-links .nav-contact { text-align:center; margin-top:10px; }
-
-  .hero {
-    grid-template-columns:1fr;
-    padding-top:65px;
-    padding-bottom:65px;
-    gap:45px;
-  }
-
-  .hero h1 { font-size:55px; letter-spacing:-3px; }
-  .hero h2 { font-size:17px; }
-  .hero-description { font-size:15px; }
-
-  .hero-card { max-width:440px; }
-
-  .section { padding:70px 0; }
-
-  .about-grid { grid-template-columns:1fr; gap:25px; }
-
-  .about-lead { font-size:18px; }
-
-  .experience-card {
-    grid-template-columns:1fr;
-    padding:23px;
-    gap:20px;
-  }
-
-  .experience-content h3 { font-size:20px; }
-
-  .stats-grid { gap:10px; }
-  .stat-card { padding:19px 15px; min-height:145px; }
-  .stat-number { font-size:35px; }
-  .stat-label { font-size:11px; }
-
-  .target-highlight {
-    flex-direction:column;
-    align-items:flex-start;
-    padding:22px;
-  }
-
-  .skill-panel { padding:23px; }
-
-  .education-item {
-    grid-template-columns:1fr;
-    gap:5px;
-    padding-left:23px;
-  }
-
-  .contact-section { padding:75px 0; }
-
-  .contact-details { gap:15px; flex-direction:column; }
-
-  .footer-inner {
-    flex-direction:column;
-    text-align:center;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html { scroll-behavior:auto; }
-  *,*::before,*::after {
-    animation-duration:.01ms !important;
-    transition-duration:.01ms !important;
-  }
-  .reveal { opacity:1; transform:none; }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Jainil Parmar — Relationship Officer with experience in corporate relations, business development, recruitment coordination and placement operations.">
+  <meta property="og:title" content="Jainil Parmar | Professional Portfolio">
+  <meta property="og:description" content="Corporate Relations • Business Development • Placement Operations">
+  <title>Jainil Parmar | Professional Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+  <div class="background-grid" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
 
-<div class="page-glow glow-one"></div>
-<div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Jainil Parmar home">JP<span>.</span></a>
 
-<header class="site-header">
-  <nav class="nav container" aria-label="Main navigation">
-    <a class="brand" href="#home" aria-label="Jainil Parmar home">JP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
 
-    <button class="menu-toggle" id="menuToggle"
-      type="button" aria-label="Open navigation"
-      aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's Talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
 
-    <div class="nav-links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#achievements">Achievements</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a class="nav-contact" href="#contact">Contact Me ↗</a>
-    </div>
-  </nav>
-</header>
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> PROFESSIONAL PORTFOLIO</p>
+        <p class="hero-intro">Hello, I'm</p>
 
-<main>
+        <h1>Jainil <span>Parmar.</span></h1>
 
-<!-- HERO SECTION -->
-<section class="hero container" id="home">
+        <p class="hero-role">Relationship Officer</p>
+        <p class="hero-speciality">
+          Corporate Relations <span>·</span> Business Development
+          <span>·</span> Placement Operations
+        </p>
 
-  <div class="hero-copy reveal">
-    <p class="eyebrow">
-      <span class="status-dot"></span>
-      OPEN TO PROFESSIONAL OPPORTUNITIES
-    </p>
+        <p class="hero-description">
+          I build meaningful corporate relationships, develop industry
+          partnerships and coordinate recruitment and placement operations
+          to connect businesses with the right talent.
+        </p>
 
-    <p class="hero-intro">Hello, I'm</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">
+            Let's Connect <span>↗</span>
+          </a>
+          <a class="button button-secondary"
+             href="./Jainil_Parmar_Resume.pdf"
+             download="Jainil_Parmar_Resume.pdf">
+            Download Resume <span>↓</span>
+          </a>
+        </div>
 
-    <h1>Jainil <span>Parmar.</span></h1>
+        <div class="hero-meta">
+          <span>⌖ Ahmedabad, Gujarat, India</span>
+          <a href="mailto:jainilparmar2046@gmail.com">
+            ✉ jainilparmar2046@gmail.com
+          </a>
+        </div>
 
-    <h2>
-      Relationship Officer
-      <span class="divider-mark">|</span>
-      Placement &amp; Industry Relations
-    </h2>
-
-    <p class="hero-description">
-      Connecting people, businesses &amp; opportunities.
-      I believe in building genuine professional relationships,
-      supporting career journeys, and creating opportunities
-      that help people and businesses grow together.
-    </p>
-
-    <div class="hero-actions">
-      <a class="button button-primary" href="#contact">
-        Let's Connect ↗
-      </a>
-
-<a class="button button-secondary"
-   href="./Jainil_Parmar_Resume.pdf"
-   download="Jainil_Parmar_Resume.pdf">
-  Download Resume ↓
-</a>
-    </div>
-
-    <div class="hero-meta">
-      <span>⌖ Ahmedabad, Gujarat, India</span>
-      <a href="mailto:jainilparmar2046@gmail.com">
-        ✉ jainilparmar2046@gmail.com
-      </a>
-    </div>
-  </div>
-
-  <aside class="hero-card reveal" aria-label="Professional profile card">
-
-    <div class="card-topline">
-      <span>PROFESSIONAL PROFILE</span>
-      <span>01 / 06</span>
-    </div>
-
-    <div class="avatar">
-      <img src="./Jainil 1.png"
-           alt="Jainil Parmar professional photograph">
-    </div>
-
-    <h3>Jainil Parmar</h3>
-    <p class="card-role">Relationship Officer</p>
-
-    <div class="card-rule"></div>
-
-    <div class="profile-fact">
-      <span>Experience</span>
-      <strong>2+ Years</strong>
-    </div>
-
-    <div class="profile-fact">
-      <span>Organization</span>
-      <strong>Skill.College</strong>
-    </div>
-
-    <div class="profile-fact">
-      <span>Career Progression</span>
-      <strong>RE → RO</strong>
-    </div>
-
-    <div class="profile-tag">
-      Corporate Relations · Business Operations
-    </div>
-  </aside>
-
-</section>
-
-<!-- ABOUT SECTION -->
-<section class="section container" id="about">
-
-  <div class="section-heading reveal">
-    <p class="eyebrow">01 — ABOUT ME</p>
-    <h2>
-      Connecting People, Businesses
-      <span>&amp; Opportunities.</span>
-    </h2>
-  </div>
-
-  <div class="about-grid">
-
-    <p class="about-lead reveal">
-      With 2+ years of experience in Business Development,
-      Corporate Relations and Placement Operations, I believe
-      in building genuine relationships, understanding people's
-      potential, and creating opportunities that bring businesses
-      and talent together. I enjoy making connections that lead
-      to professional growth and long-term value.
-    </p>
-
-    <div class="about-detail reveal">
-      <p>
-        Experienced in building corporate partnerships,
-        managing professional relationships, supporting student
-        career development, and coordinating business and
-        placement operations.
-
-        Recognised for my contributions and promoted from
-        Relationship Executive to Relationship Officer in June 2025.
-      </p>
-
-      <a class="text-link" href="#experience">
-        Explore my experience →
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<!-- EXPERIENCE SECTION -->
-<section class="section section-soft" id="experience">
-<div class="container">
-
-  <div class="section-heading reveal">
-    <p class="eyebrow">02 — PROFESSIONAL EXPERIENCE</p>
-    <h2>My professional <span>journey.</span></h2>
-  </div>
-
-  <article class="experience-card reveal">
-
-    <div class="experience-date">
-      <span class="date-pill">JUL 2024 — PRESENT</span>
-      <span class="promotion-note">Promoted · June 2025</span>
-    </div>
-
-    <div class="experience-content">
-
-      <p class="company-name">
-        DRONA EDUCATION PRIVATE LIMITED
-        <span>| Skill.College</span>
-      </p>
-
-      <h3>
-        Relationship Executive
-        <span class="arrow">→</span>
-        Relationship Officer
-      </h3>
-
-      <p class="experience-summary">
-        Progressed from student relationship and placement support
-        to corporate partnerships, recruitment coordination
-        and industry relations.
-      </p>
-
-      <div class="role-block">
-
-        <h4>Relationship Executive · July 2024 – May 2025</h4>
-
-        <ul>
-          <li>Supported student management, training and placement activities.</li>
-          <li>Assisted students with internship applications, opportunities and interview preparation.</li>
-          <li>Coordinated communication between students and corporate partners.</li>
-          <li>Maintained placement records, attendance sheets and related documentation.</li>
-        </ul>
-
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/jainil-parmar-46a262302"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <span>Available for professional connections</span>
+        </div>
       </div>
 
-      <div class="role-block">
+      <aside class="profile-card reveal" aria-label="Professional profile">
+        <div class="profile-card-top">
+          <span>PROFILE / 01</span>
+          <span class="live-indicator">● ACTIVE</span>
+        </div>
 
-        <h4>Relationship Officer · June 2025 – Present</h4>
+        <div class="profile-image-wrap">
+          <img src="./Jainil 1.png" alt="Professional portrait of Jainil Parmar">
+        </div>
 
-        <ul>
-          <li>Developed corporate partnerships to generate placement and internship opportunities.</li>
-          <li>Identified companies, negotiated collaborations and managed industry tie-ups.</li>
-          <li>Built and maintained corporate partner portfolios and hiring requirements.</li>
-          <li>Coordinated recruitment, candidate shortlisting, interviews, selection and onboarding.</li>
-          <li>Guided students on career readiness, skill development and placement opportunities.</li>
-          <li>Managed LOI, LOC, attendance records and placement-related documentation.</li>
-        </ul>
+        <p class="profile-overline">CURRENT POSITION</p>
+        <h2>Jainil Parmar</h2>
+        <p class="profile-position">Relationship Officer</p>
 
+        <div class="profile-divider"></div>
+
+        <div class="profile-fact">
+          <span>Experience</span>
+          <strong>2+ Years</strong>
+        </div>
+        <div class="profile-fact">
+          <span>Organization</span>
+          <strong>Skill.College</strong>
+        </div>
+        <div class="profile-fact">
+          <span>Career Growth</span>
+          <strong>RE → RO</strong>
+        </div>
+
+        <div class="profile-bottom">
+          <span class="mini-dot"></span>
+          Building connections. Creating opportunities.
+        </div>
+        <span class="card-decoration" aria-hidden="true">JP.</span>
+      </aside>
+
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>People first.<br><span>Relationships that matter.</span></h2>
       </div>
-    </div>
-  </article>
 
-</div>
-</section>
+      <div class="about-grid">
+        <div class="about-lead reveal">
+          <span class="large-quote">“</span>
+          <p>
+            I believe strong professional relationships are built through
+            trust, communication and consistent effort.
+          </p>
+        </div>
 
-<!-- ACHIEVEMENTS SECTION -->
-<section class="section container" id="achievements">
+        <div class="about-detail reveal">
+          <p>
+            I am a results-driven professional with 2+ years of experience
+            across Business Development, Corporate Relations, Placement
+            Operations, Recruitment Coordination and Relationship Management.
+          </p>
+          <p>
+            At Skill.College, I work with companies and students to develop
+            hiring opportunities, coordinate recruitment processes and
+            support career development. I progressed from Relationship
+            Executive to Relationship Officer in June 2025.
+          </p>
+          <a class="text-link" href="#experience">Explore my journey <span>→</span></a>
+        </div>
+      </div>
 
-  <div class="section-heading reveal">
-    <p class="eyebrow">03 — KEY ACHIEVEMENTS</p>
-    <h2>Results that <span>matter.</span></h2>
-    <p class="section-subtitle">
-      Performance highlights · April 2025 – March 2026
-    </p>
-  </div>
-
-  <div class="stats-grid">
-
-    <article class="stat-card reveal">
-      <span class="stat-number">157</span>
-      <span class="stat-label">Companies approached</span>
-      <span class="stat-line"></span>
-    </article>
-
-    <article class="stat-card reveal">
-      <span class="stat-number">250</span>
-      <span class="stat-label">Placement &amp; internship opportunities generated</span>
-      <span class="stat-line"></span>
-    </article>
-
-    <article class="stat-card reveal">
-      <span class="stat-number">95</span>
-      <span class="stat-label">Students placed</span>
-      <span class="stat-line"></span>
-    </article>
-
-    <article class="stat-card reveal">
-      <span class="stat-number">10</span>
-      <span class="stat-label">Industry partnership agreements</span>
-      <span class="stat-line"></span>
-    </article>
-
-  </div>
-
-  <div class="target-highlight reveal">
-    <div>
-      <span class="target-label">MONTHLY PLACEMENT PERFORMANCE</span>
-      <h3>20 <span>/ 15</span></h3>
-    </div>
-
-    <p>
-      Achieved 20 student placements against a monthly
-      target of 15.
-    </p>
-  </div>
-
-</section>
-
-<!-- SKILLS SECTION -->
-<section class="section section-soft" id="skills">
-<div class="container">
-
-  <div class="section-heading reveal">
-    <p class="eyebrow">04 — SKILLS &amp; EXPERTISE</p>
-    <h2>What I bring <span>to the table.</span></h2>
-  </div>
-
-  <div class="skills-layout">
-
-    <div class="skill-panel reveal">
-      <h3>Core Skills</h3>
-
-      <div class="skill-tags">
-        <span>Placement Coordination</span>
-        <span>Industry &amp; Corporate Relations</span>
-        <span>Relationship Management</span>
-        <span>Business Development</span>
-        <span>Company Tie-ups &amp; Collaboration</span>
-        <span>Recruitment &amp; Talent Sourcing</span>
-        <span>Stakeholder Management</span>
+      <div class="about-pill-row reveal">
+        <span>Corporate Partnerships</span>
+        <span>Recruitment Coordination</span>
         <span>Student Career Support</span>
-        <span>Interview &amp; Onboarding Coordination</span>
         <span>Business Operations</span>
-        <span>Administrative Coordination</span>
-        <span>Documentation Management</span>
-        <span>Leadership &amp; Team Coordination</span>
-        <span>Problem Solving</span>
-        <span>Decision Making</span>
       </div>
-    </div>
+    </section>
 
-    <div class="skill-panel tools-panel reveal">
-      <h3>Technical Skills</h3>
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / PROFESSIONAL EXPERIENCE</p>
+          <h2>A journey of <span>growth.</span></h2>
+          <p class="section-subtitle">
+            Learning, contributing and taking on greater responsibilities.
+          </p>
+        </div>
 
-      <div class="tool-item">
-        <span class="tool-icon">M</span>
-        <div>
-          <strong>Microsoft 365</strong>
-          <small>Productivity &amp; office tools</small>
+        <article class="experience-card reveal">
+          <div class="experience-sidebar">
+            <span class="date-pill">JUL 2024 — PRESENT</span>
+            <div class="company-mark">SC<span>.</span></div>
+            <p class="company-label">Drona Education Private Limited</p>
+            <p class="company-product">Product · Skill.College</p>
+            <span class="promotion-badge">PROMOTED · JUNE 2025</span>
+          </div>
+
+          <div class="experience-main">
+            <p class="eyebrow">CAREER PROGRESSION</p>
+            <div class="career-step">
+              <span class="step-dot"></span>
+              <div>
+                <p class="step-date">JULY 2024 — MAY 2025</p>
+                <h3>Relationship Executive</h3>
+                <ul>
+                  <li>Supported student management, training and placement activities.</li>
+                  <li>Assisted students with internship opportunities and interview preparation.</li>
+                  <li>Coordinated communication between students and corporate partners.</li>
+                  <li>Maintained placement records, attendance sheets and documentation.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="career-step current-step">
+              <span class="step-dot"></span>
+              <div>
+                <p class="step-date">JUNE 2025 — PRESENT</p>
+                <h3>Relationship Officer</h3>
+                <ul>
+                  <li>Develop corporate partnerships and generate placement and internship opportunities.</li>
+                  <li>Identify companies, manage collaborations and maintain industry relationships.</li>
+                  <li>Coordinate hiring requirements, candidate shortlisting and interviews.</li>
+                  <li>Support students with career readiness and placement opportunities.</li>
+                  <li>Manage LOI, LOC, attendance and placement-related documentation.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section container" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / WHAT I DO</p>
+        <h2>Work that creates <span>impact.</span></h2>
+        <p class="section-subtitle">
+          Areas of work across corporate relationships, recruitment and operations.
+        </p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card reveal">
+          <div class="work-number">01</div>
+          <div class="work-icon">↗</div>
+          <h3>Corporate Relations</h3>
+          <p>
+            Building company connections, developing partnerships,
+            understanding hiring needs and maintaining professional
+            relationships with industry stakeholders.
+          </p>
+          <div class="work-tags">
+            <span>Company Tie-ups</span><span>Partnerships</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-number">02</div>
+          <div class="work-icon">◎</div>
+          <h3>Placement Operations</h3>
+          <p>
+            Coordinating student placement activities, managing hiring
+            requirements, supporting interview processes and tracking
+            placement progress.
+          </p>
+          <div class="work-tags">
+            <span>Student Support</span><span>Coordination</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-number">03</div>
+          <div class="work-icon">▤</div>
+          <h3>Recruitment Coordination</h3>
+          <p>
+            Connecting candidate profiles with company requirements,
+            coordinating shortlisting, interview scheduling, selection
+            communication and onboarding.
+          </p>
+          <div class="work-tags">
+            <span>Talent Sourcing</span><span>Interviews</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-number">04</div>
+          <div class="work-icon">▦</div>
+          <h3>Reporting &amp; Documentation</h3>
+          <p>
+            Maintaining placement trackers, company records, attendance
+            documentation, LOI and LOC coordination and operational reports.
+          </p>
+          <div class="work-tags">
+            <span>Excel</span><span>Documentation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / KEY ACHIEVEMENTS</p>
+          <h2>Numbers behind the <span>journey.</span></h2>
+          <p class="section-subtitle">
+            Annual performance highlights · April 2025 – March 2026
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card reveal">
+            <span class="stat-index">01</span>
+            <strong class="stat-number">157<span>+</span></strong>
+            <p>Companies approached</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-index">02</span>
+            <strong class="stat-number">250<span>+</span></strong>
+            <p>Placement and internship opportunities created</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-index">03</span>
+            <strong class="stat-number">95</strong>
+            <p>Students placed</p>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-index">04</span>
+            <strong class="stat-number">10</strong>
+            <p>Industry partnership agreements signed</p>
+          </article>
+        </div>
+
+        <div class="performance-card reveal">
+          <div>
+            <p class="eyebrow">MONTHLY PLACEMENT PERFORMANCE</p>
+            <h3>20 <span>/ 15</span></h3>
+            <p>Students placed against the monthly target.</p>
+          </div>
+          <div class="performance-visual" aria-label="20 placements against a target of 15">
+            <div class="performance-track"><span></span></div>
+            <div class="performance-labels">
+              <span>Target: 15</span>
+              <strong>Achievement: 20</strong>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="tool-item">
-        <span class="tool-icon google">G</span>
-        <div>
-          <strong>Google Workspace</strong>
-          <small>Cloud productivity &amp; collaboration</small>
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / SKILLS &amp; EXPERTISE</p>
+        <h2>A versatile <span>skill set.</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="skill-card-label">01 / RELATIONSHIPS</span>
+          <h3>Corporate &amp; Business</h3>
+          <div class="skill-list">
+            <span>Industry &amp; Corporate Relations</span>
+            <span>Relationship Management</span>
+            <span>Business Development</span>
+            <span>Company Tie-ups &amp; Collaboration</span>
+            <span>Stakeholder Management</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-card-label">02 / PEOPLE</span>
+          <h3>Recruitment &amp; Placement</h3>
+          <div class="skill-list">
+            <span>Placement Coordination</span>
+            <span>Recruitment &amp; Talent Sourcing</span>
+            <span>Student Career Support</span>
+            <span>Interview Coordination</span>
+            <span>Onboarding Coordination</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-card-label">03 / EXECUTION</span>
+          <h3>Operations &amp; Management</h3>
+          <div class="skill-list">
+            <span>Business Operations</span>
+            <span>Administrative Coordination</span>
+            <span>Documentation Management</span>
+            <span>Leadership &amp; Team Coordination</span>
+            <span>Problem Solving &amp; Decision Making</span>
+          </div>
+        </article>
+
+        <article class="skill-card tools-card reveal">
+          <span class="skill-card-label">04 / DIGITAL TOOLS</span>
+          <h3>Tools I work with</h3>
+          <div class="tool-row">
+            <span class="tool-symbol">M</span>
+            <div><strong>Microsoft 365</strong><small>Excel · Word · Office tools</small></div>
+          </div>
+          <div class="tool-row">
+            <span class="tool-symbol google-symbol">G</span>
+            <div><strong>Google Workspace</strong><small>Sheets · Docs · Drive · Forms</small></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">06 / EDUCATION</p>
+          <h2>Learning is a <span>journey.</span></h2>
+        </div>
+
+        <div class="education-list">
+          <article class="education-item reveal">
+            <span class="education-year">2024 — PRESENT</span>
+            <div>
+              <h3>Silver Oak University</h3>
+              <p>Bachelor of Vocation (B.Voc.) in Management &amp; Entrepreneurship</p>
+              <span>Gota, Ahmedabad</span>
+            </div>
+            <span class="education-type">UNDERGRADUATE</span>
+          </article>
+
+          <article class="education-item reveal">
+            <span class="education-year">2023 — 2024</span>
+            <div>
+              <h3>St. Mary's English School</h3>
+              <p>Higher Secondary Certificate (HSC)</p>
+              <span>Isanpur, Ahmedabad</span>
+            </div>
+            <span class="education-type">HSC</span>
+          </article>
+
+          <article class="education-item reveal">
+            <span class="education-year">2021 — 2022</span>
+            <div>
+              <h3>St. Mary's English School</h3>
+              <p>Secondary School Certificate (SSC)</p>
+              <span>Isanpur, Ahmedabad</span>
+            </div>
+            <span class="education-type">SSC</span>
+          </article>
+        </div>
+
+        <div class="language-row reveal">
+          <strong>LANGUAGES</strong>
+          <span>English</span>
+          <span>Hindi</span>
+          <span>Gujarati</span>
         </div>
       </div>
-    </div>
+    </section>
 
-  </div>
-</div>
-</section>
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">07 / LET'S CONNECT</p>
+        <h2>Good things start<br>with a <span>conversation.</span></h2>
+        <p class="contact-copy">
+          Have a professional opportunity, collaboration or business
+          connection in mind? Let's connect and explore possibilities.
+        </p>
 
-<!-- EDUCATION SECTION -->
-<section class="section container" id="education">
+        <div class="contact-actions">
+          <a class="button button-primary"
+             href="mailto:jainilparmar2046@gmail.com">Email Me ↗</a>
+          <a class="button button-secondary"
+             href="https://www.linkedin.com/in/jainil-parmar-46a262302"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
 
-  <div class="section-heading reveal">
-    <p class="eyebrow">05 — EDUCATION</p>
-    <h2>Learning &amp; <span>development.</span></h2>
-  </div>
-
-  <div class="education-list">
-
-    <article class="education-item reveal">
-      <div class="education-year">2024 — PRESENT</div>
-      <div>
-        <h3>Silver Oak University</h3>
-        <p>Bachelor of Vocation (B.Voc.) in Management and Entrepreneurship &amp; Professional Skills</p>
-        <span>Gota, Ahmedabad</span>
+        <div class="contact-details">
+          <a href="tel:+919228405727">+91 9228405727</a>
+          <a href="mailto:jainilparmar2046@gmail.com">jainilparmar2046@gmail.com</a>
+          <span>Ahmedabad, Gujarat, India</span>
+        </div>
       </div>
-    </article>
+    </section>
+  </main>
 
-    <article class="education-item reveal">
-      <div class="education-year">2023 — 2024</div>
-      <div>
-        <h3>St. Mary's English School</h3>
-        <p>Higher Secondary Certificate (HSC)</p>
-        <span>Isanpur, Ahmedabad</span>
-      </div>
-    </article>
-
-    <article class="education-item reveal">
-      <div class="education-year">2021 — 2022</div>
-      <div>
-        <h3>St. Mary's English School</h3>
-        <p>Secondary School Certificate (SSC)</p>
-        <span>Isanpur, Ahmedabad</span>
-      </div>
-    </article>
-
-  </div>
-
-  <div class="language-row reveal">
-    <strong>LANGUAGES</strong>
-    <span>English</span>
-    <span>Hindi</span>
-    <span>Gujarati</span>
-  </div>
-
-</section>
-
-<!-- CONTACT SECTION -->
-<section class="contact-section" id="contact">
-
-  <div class="container contact-inner reveal">
-
-    <p class="eyebrow">06 — GET IN TOUCH</p>
-
-    <h2>
-      Let's create something
-      <br>
-      <span>meaningful together.</span>
-    </h2>
-
-    <p class="contact-copy">
-      Have an opportunity, collaboration or professional
-      connection in mind? I'd be happy to hear from you.
-    </p>
-
-    <div class="contact-actions">
-
-      <a class="button button-primary"
-         href="mailto:jainilparmar2046@gmail.com">
-        Email Me ↗
-      </a>
-
-      <a class="button button-outline"
-         href="https://www.linkedin.com/in/jainil-parmar-46a262302"
-         target="_blank" rel="noopener noreferrer">
-        Connect on LinkedIn ↗
-      </a>
-
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">JP<span>.</span></a>
+      <p>© <span id="year"></span> Jainil Parmar. Crafted with purpose.</p>
+      <a href="#home">Back to top ↑</a>
     </div>
+  </footer>
 
-    <div class="contact-details">
-
-      <a href="tel:+919228405727">+91 9228405727</a>
-
-      <a href="mailto:jainilparmar2046@gmail.com">
-        jainilparmar2046@gmail.com
-      </a>
-
-      <span>Ahmedabad, Gujarat, India</span>
-
-    </div>
-
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container footer-inner">
-
-    <a class="brand" href="#home">JP<span>.</span></a>
-
-    <p>
-      © <span id="year"></span> Jainil Parmar. All rights reserved.
-    </p>
-
-    <a href="#home">Back to top ↑</a>
-
-  </div>
-</footer>
-
-<script>
-
-// Mobile navigation
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-
-  menuToggle.setAttribute("aria-expanded", isOpen);
-  menuToggle.setAttribute(
-    "aria-label",
-    isOpen ? "Close navigation" : "Open navigation"
-  );
-});
-
-// Close menu after clicking a navigation link
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation");
-  });
-});
-
-// Automatic copyright year
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-// Scroll reveal animations
-const revealElements = document.querySelectorAll(".reveal");
-
-if ("IntersectionObserver" in window) {
-
-  const observer = new IntersectionObserver(entries => {
-
-    entries.forEach(entry => {
-
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-
-    });
-
-  }, {
-    threshold: 0.12
-  });
-
-  revealElements.forEach(element => observer.observe(element));
-
-} else {
-
-  revealElements.forEach(element => element.classList.add("visible"));
-
-}
-
-</script>
-
+  <script src="./script.js"></script>
 </body>
 </html>

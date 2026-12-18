@@ -1,19 +1,9 @@
 
-// ===================================
-// MOBILE NAVIGATION
-// ===================================
-
+// Mobile Navigation
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 if (menuToggle && navLinks) {
-  function closeMenu() {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation");
-    document.body.classList.remove("menu-open");
-  }
-
   menuToggle.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
 
@@ -22,102 +12,52 @@ if (menuToggle && navLinks) {
       "aria-label",
       isOpen ? "Close navigation" : "Open navigation"
     );
-
-    document.body.classList.toggle("menu-open", isOpen);
   });
 
-  navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMenu);
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeMenu();
-    }
-  });
-
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 760) {
-      closeMenu();
-    }
+  document.querySelectorAll("#navLinks a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+    });
   });
 }
 
-// ===================================
-// AUTOMATIC FOOTER YEAR
-// ===================================
+// Resume Print
+const printResume = document.getElementById("printResume");
 
+if (printResume) {
+  printResume.addEventListener("click", () => {
+    window.print();
+  });
+}
+
+// Automatic Copyright Year
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// ===================================
-// SCROLL REVEAL ANIMATION
-// ===================================
-
+// Scroll Reveal Animation
 const revealItems = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
-  const revealObserver = new IntersectionObserver(
-    (entries, observer) => {
+  const observer = new IntersectionObserver(
+    (entries, currentObserver) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
+          currentObserver.unobserve(entry.target);
         }
       });
     },
     {
-      threshold: 0.12,
-      rootMargin: "0px 0px -30px 0px"
+      threshold: 0.12
     }
   );
 
-  revealItems.forEach((item) => {
-    revealObserver.observe(item);
-  });
+  revealItems.forEach((item) => observer.observe(item));
 } else {
-  revealItems.forEach((item) => {
-    item.classList.add("visible");
-  });
-}
-
-// ===================================
-// ACTIVE NAVIGATION LINK
-// ===================================
-
-const pageSections = document.querySelectorAll("main section[id]");
-const pageNavLinks = document.querySelectorAll(
-  '.nav-links a[href^="#"]'
-);
-
-if ("IntersectionObserver" in window && pageSections.length) {
-  const sectionObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const activeId = entry.target.id;
-
-          pageNavLinks.forEach((link) => {
-            const isActive = link.getAttribute("href") === `#${activeId}`;
-
-            if (isActive) {
-              link.classList.add("active");
-            } else {
-              link.classList.remove("active");
-            }
-          });
-        }
-      });
-    },
-    {
-      rootMargin: "-30% 0px -60% 0px"
-    }
-  );
-
-  pageSections.forEach((section) => {
-    sectionObserver.observe(section);
-  });
+  revealItems.forEach((item) => item.classList.add("visible"));
 }

@@ -25,13 +25,9 @@ if (menuToggle && navLinks) {
 
 // Resume Print
 const printResume = document.getElementById("printResume");
-
-if (printResume) {
-  printResume.addEventListener("click", () => {
-    window.print();
-  });
-}
-
+if (printResume) {printResume.addEventListener("click", () => 
+  {window.print();
+  });}
 // Automatic Copyright Year
 const yearElement = document.getElementById("year");
 

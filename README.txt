@@ -1,65 +1,100 @@
 JAINIL PARMAR — PROFESSIONAL PORTFOLIO
-======================================
+========================================
 
-WEBSITE FILES
--------------
+PROJECT OVERVIEW
+----------------
 
-1. index.html
-   Main website content and structure.
+A responsive personal portfolio website showcasing my professional experience,
+career progression, achievements, skills, education and contact information.
 
-2. style.css
-   Website design, colors, layouts and responsive styling.
-
-3. script.js
-   Mobile navigation, animations and automatic copyright year.
-
-4. README.txt
-   Website setup instructions.
-
-5. README.md
-   Markdown documentation.
+Live Website:
+https://jainilparmar2046.github.io/jainil-parmar-portfolio/
 
 
-REQUIRED PERSONAL FILES
+TECHNOLOGIES USED
+-----------------
+
+1. HTML5
+2. CSS3
+3. JavaScript
+4. Google Fonts
+5. Responsive Web Design
+
+
+PROJECT STRUCTURE
+-----------------
+
+index.html
+    Main website structure and content.
+
+style.css
+    Website design, colors, layouts and responsive styling.
+
+script.js
+    Mobile navigation, scroll animations and automatic copyright year.
+
+README.md
+    Project documentation.
+
+README.txt
+    Project setup instructions.
+
+Jainil 1.png
+    Professional profile photograph.
+
+Jainil_Parmar_Resume.pdf
+    Downloadable professional resume.
+
+
+WEBSITE FEATURES
+----------------
+
+1. Professional introduction and profile section.
+2. About Me section.
+3. Professional experience and career progression.
+4. Key achievements and performance statistics.
+5. Core Skills and Technical Skills.
+6. Education and language details.
+7. Email contact option.
+8. WhatsApp contact option.
+9. LinkedIn profile connection.
+10. Downloadable resume.
+11. Responsive mobile navigation.
+12. Scroll reveal animations.
+13. Automatic copyright year.
+
+
+HOW TO PREVIEW THE WEBSITE
+--------------------------
+
+1. Download or clone the repository.
+2. Keep all website files in the same folder.
+3. Add your professional photograph.
+4. Add your latest resume PDF.
+5. Open index.html in your web browser.
+
+
+GITHUB PAGES DEPLOYMENT
 -----------------------
 
-Add these two files to the same folder:
-
-1. Jainil 1.png
-   Your professional profile photograph.
-
-2. Jainil_Parmar_Resume.pdf
-   Your latest resume PDF.
-
-
-HOW TO PREVIEW
---------------
-
-1. Keep all website files in one folder.
-2. Add your photograph and resume PDF.
-3. Open index.html in your browser.
-4. Check the website on desktop and mobile.
+1. Open your GitHub repository.
+2. Upload all website files.
+3. Upload your profile photograph and resume.
+4. Keep all files in the repository root folder.
+5. Commit and push your changes.
+6. Open Settings in your GitHub repository.
+7. Select Pages.
+8. Under Build and deployment, select Deploy from a branch.
+9. Select your deployment branch, usually main.
+10. Select the root folder (/root).
+11. Click Save.
+12. Wait for GitHub Pages to publish your website.
 
 
-HOW TO UPLOAD TO GITHUB
------------------------
+CONTACT INFORMATION
+-------------------
 
-1. Open your GitHub portfolio repository.
-2. Upload index.html.
-3. Upload style.css.
-4. Upload script.js.
-5. Upload README.txt and README.md.
-6. Upload Jainil 1.png.
-7. Upload Jainil_Parmar_Resume.pdf.
-8. Keep all files in the repository root.
-9. Commit your changes.
-10. Open Settings > Pages.
-11. Select your deployment branch and root folder.
-12. Save and wait for GitHub Pages to publish.
-
-
-CONTACT DETAILS
----------------
+Name: Jainil Parmar
 
 Email:
 jainilparmar2046@gmail.com
@@ -73,26 +108,36 @@ https://wa.me/919228405727
 LinkedIn:
 https://www.linkedin.com/in/jainil-parmar-46a262302
 
-
-IMPORTANT
----------
-
-Microsoft 365 and Google Workspace logos load online.
-
-ERP is displayed as a text badge because the exact ERP
-software name has not been provided.
-
-Verify your achievement figures, company legal name and
-official degree title before publishing.
+Location:
+Ahmedabad, Gujarat, India
 
 
-EDITING
--------
+HOW TO CUSTOMIZE
+----------------
 
-Website content: index.html
+HTML CONTENT:
+Edit index.html to update personal information, experience,
+achievements, skills and education.
 
-Website design: style.css
+WEBSITE DESIGN:
+Edit style.css to change colors, fonts, layouts, spacing,
+animations and responsive styling.
 
-Website functionality: script.js
+WEBSITE FUNCTIONALITY:
+Edit script.js to update navigation, animations and
+interactive functionality.
 
-Keep all three files in the same folder.
+
+IMPORTANT NOTES
+---------------
+
+1. Keep index.html, style.css and script.js in the same folder.
+2. Keep the profile photograph filename exactly as:
+   Jainil 1.png
+3. Keep the resume filename exactly as:
+   Jainil_Parmar_Resume.pdf
+4. Make sure the filenames and paths match the HTML code.
+5. Verify all personal details and achievement figures before publishing.
+
+
+© Jainil Parmar. All Rights Reserved.

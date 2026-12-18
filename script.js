@@ -1,15 +1,17 @@
-// =================================================
-// JAINIL PARMAR — PORTFOLIO JAVASCRIPT
-// =================================================
+/* ==================================================
+   JAINIL PARMAR — PORTFOLIO JAVASCRIPT
+   Compatible with current index.html
+================================================== */
 
 
-// MOBILE NAVIGATION
+/* ---------- MOBILE NAVIGATION ---------- */
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 if (menuToggle && navLinks) {
 
+  // Toggle mobile navigation
   menuToggle.addEventListener("click", () => {
 
     const isOpen = navLinks.classList.toggle("open");
@@ -27,8 +29,7 @@ if (menuToggle && navLinks) {
   });
 
 
-  // CLOSE MENU AFTER CLICKING A NAVIGATION LINK
-
+  // Close navigation after clicking a link
   navLinks.querySelectorAll("a").forEach((link) => {
 
     link.addEventListener("click", () => {
@@ -50,8 +51,7 @@ if (menuToggle && navLinks) {
   });
 
 
-  // CLOSE MENU USING ESCAPE KEY
-
+  // Close navigation with Escape key
   document.addEventListener("keydown", (event) => {
 
     if (event.key === "Escape") {
@@ -72,11 +72,32 @@ if (menuToggle && navLinks) {
 
   });
 
+
+  // Close mobile navigation when returning to desktop
+  window.addEventListener("resize", () => {
+
+    if (window.innerWidth > 650) {
+
+      navLinks.classList.remove("open");
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+      );
+
+      menuToggle.setAttribute(
+        "aria-label",
+        "Open navigation"
+      );
+
+    }
+
+  });
+
 }
 
 
-
-// AUTOMATIC COPYRIGHT YEAR
+/* ---------- AUTOMATIC COPYRIGHT YEAR ---------- */
 
 const yearElement = document.getElementById("year");
 
@@ -87,16 +108,15 @@ if (yearElement) {
 }
 
 
-
-// SCROLL REVEAL ANIMATION
+/* ---------- SCROLL REVEAL ANIMATION ---------- */
 
 const revealElements = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
 
-  const observer = new IntersectionObserver(
+  const revealObserver = new IntersectionObserver(
 
-    (entries, currentObserver) => {
+    (entries, observer) => {
 
       entries.forEach((entry) => {
 
@@ -104,7 +124,7 @@ if ("IntersectionObserver" in window) {
 
           entry.target.classList.add("visible");
 
-          currentObserver.unobserve(entry.target);
+          observer.unobserve(entry.target);
 
         }
 
@@ -113,7 +133,8 @@ if ("IntersectionObserver" in window) {
     },
 
     {
-      threshold: 0.12
+      threshold: 0.12,
+      rootMargin: "0px 0px -30px 0px"
     }
 
   );
@@ -121,13 +142,13 @@ if ("IntersectionObserver" in window) {
 
   revealElements.forEach((element) => {
 
-    observer.observe(element);
+    revealObserver.observe(element);
 
   });
 
 } else {
 
-  // FALLBACK FOR OLDER BROWSERS
+  // Fallback for browsers without IntersectionObserver
 
   revealElements.forEach((element) => {
 
@@ -136,3 +157,8 @@ if ("IntersectionObserver" in window) {
   });
 
 }
+
+
+/* ---------- CURRENT YEAR AND NAVIGATION READY ---------- */
+
+document.documentElement.classList.add("js-ready");

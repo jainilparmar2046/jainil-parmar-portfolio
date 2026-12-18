@@ -1,39 +1,138 @@
+// =================================================
+// JAINIL PARMAR — PORTFOLIO JAVASCRIPT
+// =================================================
+
+
+// MOBILE NAVIGATION
+
 const menuToggle = document.getElementById("menuToggle");
-const siteNav = document.getElementById("siteNav");
-const backToTop = document.getElementById("backToTop");
+const navLinks = document.getElementById("navLinks");
 
-if (menuToggle && siteNav) {
+if (menuToggle && navLinks) {
+
   menuToggle.addEventListener("click", () => {
-    const isOpen = siteNav.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute(
+      "aria-expanded",
+      String(isOpen)
+    );
+
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
+
   });
 
-  siteNav.querySelectorAll("a").forEach((link) => {
+
+  // CLOSE MENU AFTER CLICKING A NAVIGATION LINK
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+
     link.addEventListener("click", () => {
-      siteNav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
+
+      navLinks.classList.remove("open");
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+      );
+
+      menuToggle.setAttribute(
+        "aria-label",
+        "Open navigation"
+      );
+
     });
+
   });
+
+
+  // CLOSE MENU USING ESCAPE KEY
+
+  document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape") {
+
+      navLinks.classList.remove("open");
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+      );
+
+      menuToggle.setAttribute(
+        "aria-label",
+        "Open navigation"
+      );
+
+    }
+
+  });
+
 }
 
-document.getElementById("year").textContent = new Date().getFullYear();
 
-const revealObserver = new IntersectionObserver((entries, observer) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
+
+// AUTOMATIC COPYRIGHT YEAR
+
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+
+  yearElement.textContent = new Date().getFullYear();
+
+}
+
+
+
+// SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+  const observer = new IntersectionObserver(
+
+    (entries, currentObserver) => {
+
+      entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          currentObserver.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+
+    {
+      threshold: 0.12
     }
+
+  );
+
+
+  revealElements.forEach((element) => {
+
+    observer.observe(element);
+
   });
-}, { threshold: 0.12 });
 
-document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+} else {
 
-window.addEventListener("scroll", () => {
-  backToTop.classList.toggle("visible", window.scrollY > 500);
-});
+  // FALLBACK FOR OLDER BROWSERS
 
-backToTop.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
+  revealElements.forEach((element) => {
+
+    element.classList.add("visible");
+
+  });
+
+}

@@ -1,6 +1,7 @@
+
 /* ==================================================
    JAINIL PARMAR — PROFESSIONAL PORTFOLIO
-   Main stylesheet | Compatible with current index.html
+   Main stylesheet | Updated version
 ================================================== */
 
 /* ---------- ROOT VARIABLES ---------- */
@@ -322,17 +323,31 @@ section[id] {
   margin-top: 30px;
 }
 
+/* ---------- HERO CONTACT DETAILS ---------- */
+
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  align-items: center;
+  gap: 12px 20px;
   margin-top: 32px;
   color: var(--muted);
   font-size: 12px;
 }
 
+.hero-meta a {
+  transition: color var(--transition);
+}
+
 .hero-meta a:hover {
   color: var(--accent);
+}
+
+.hero-meta span,
+.hero-meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 /* ---------- HERO PROFILE CARD ---------- */
@@ -783,6 +798,10 @@ section[id] {
   font-size: 12px;
 }
 
+.contact-details a {
+  transition: color var(--transition);
+}
+
 .contact-details a:hover {
   color: var(--accent);
 }
@@ -924,6 +943,7 @@ section[id] {
 
   .hero-meta {
     flex-direction: column;
+    align-items: flex-start;
     gap: 10px;
   }
 

@@ -433,25 +433,23 @@ section[id] {
 
 /* ---------- ABOUT SECTION ---------- */
 
+/* ---------- ABOUT SECTION ---------- */
+
+/* ---------- ABOUT SECTION ---------- */
+
 .about-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 60px;
-  align-items: start;
+  display: block;
 }
 
 .about-lead {
+  max-width: 900px;
   color: #e0e8f2;
   font-size: 19px;
   line-height: 1.9;
 }
 
 .about-detail {
-  padding-left: 25px;
-  border-left: 2px solid var(--accent);
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.9;
+  display: none;
 }
 
 .text-link {
@@ -460,6 +458,7 @@ section[id] {
   color: var(--accent);
   font-size: 13px;
   font-weight: 700;
+  transition: color var(--transition);
 }
 
 .text-link:hover {
